@@ -58,6 +58,8 @@ The agent command must let the agent run shell commands and write files in the r
 | [PROCESS.md](PROCESS.md) | the loop, its fractal form, the roles, the rules the queue enforces |
 | [TREES.md](TREES.md) | when to start a tree, rush its blocker, kill it, or switch, with numbers |
 | [STRATEGIES.md](STRATEGIES.md) | the strategy catalogue: when, how, cost, evidence |
+| [references/ROOTS.md](references/ROOTS.md) | the strategy library: 53 first moves for a problem, each with its first split, cheap test, blocker, cost and Lean template; priors from the first moves of 115 resolved Erdős problems ([roots.tsv](references/roots.tsv)) |
+| [scripts/selector.py](scripts/selector.py) | ranks the library's first moves for a problem statement: `python3 scripts/selector.py select --file my-problem.md` |
 | [templates/](templates/) | role briefs: coordinator, lens, referee, blind reframer, checker |
 | [tools/mathq](tools/mathq/) | the proof queue: claims, verdicts, checks, cuts |
 | [tools/solve](tools/solve/) | the one-command local run |

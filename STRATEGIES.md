@@ -2,6 +2,8 @@
 
 Each entry gives when to use it, how, what it costs, and the evidence for it. [CONTRIBUTING.md](CONTRIBUTING.md) defines the evidence levels (E1 to E3) and the status words. Numbers come from the cited source and apply to that source only.
 
+This file covers how to run an attack. The mathematical first moves (53 roots, with priors and Lean templates) are in [references/ROOTS.md](references/ROOTS.md); [scripts/selector.py](scripts/selector.py) ranks them for a given statement.
+
 ## Allocation
 
 ### Tree portfolio, blocker first, halving
