@@ -55,7 +55,7 @@ The agent command must let the agent run shell commands and write files in the r
 
 | File | Content |
 |---|---|
-| [PROCESS.md](PROCESS.md) | the loop, its fractal form, the roles, the rules the queue enforces |
+| [PROCESS.md](PROCESS.md) | the recursive proof procedure, from the first blocker to a checked result |
 | [TREES.md](TREES.md) | when to start a tree, rush its blocker, kill it, or switch, with numbers |
 | [STRATEGIES.md](STRATEGIES.md) | the strategy catalogue: when, how, cost, evidence |
 | [references/ROOTS.md](references/ROOTS.md) | the strategy library: 53 first moves for a problem, each with its first split, cheap test, blocker, cost and Lean template; priors from the first moves of 115 resolved Erdős problems ([roots.tsv](references/roots.tsv)) |

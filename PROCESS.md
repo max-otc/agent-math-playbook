@@ -1,75 +1,24 @@
-# Process
+# Proof process
 
-One loop. It runs on the whole problem and again on any node that is too big to close in a few boxes.
+Run the same procedure on the theorem and on each named blocker.
 
-## The loop
+| Step | Evidence to leave |
+|---|---|
+| 0. Select | Copy the exact statement, assumptions and quantifiers. Check prior attempts and solved neighbours. Rank several different approaches by the property each needs and its cheapest decisive test. Keep both sides open. |
+| 1. Think and split | State the node, its blocker, a falsifier and a chance estimate. Consider two or three angles. Label each obligation of the chosen angle as specific to that route or necessary for the parent. Check the implications and the assembly argument. A hard child must be strictly easier than its parent. Keep a direct approach when the node is already the hard core. |
+| 2. Test and recurse | Try to falsify the node before proving it. Park easy obligations and those you judge at least 90% likely. Run this procedure on the hard child. Use compute after checking that the work is on the critical path. |
+| 3. Assemble | Once all hard obligations in the angle pass, return to the parked work. An all-easy angle reopens after its initial screen. Re-derive the full paper proof against the exact parent statement. Have a separate checker verify it. |
+| 4. Formalise | Check the critical path in Lean, including the allowed axioms and the exact statement. Keep the artifact and its check together. |
+| 5. Deliver | Date the self-contained proof note. Independently verify statement fidelity and send the checked result through the problem's venue. |
 
-```text
-target -> portfolio of trees -> blocker first -> box -> halving -> referee -> (next box | proof)
-                                                   \-> checker on every DEAD and SOLVED claim
-```
+## What a refutation changes
 
-1. **Fix the target.** Write the exact statement, its source and the known partial results. Say what counts as a YES and as a NO answer. Lenses wait until the target is fixed. A wrong statement wastes every later step.
-2. **Open a portfolio of trees.** A tree is one top-level framing of the problem. Its root is the problem. Its nodes are the claims that framing needs. Start several trees at once, not one tree deeper. A blind reframer writes the framings before it sees the main attack.
-3. **Rush the blocker.** In each tree, name the node most likely to fail. Attack it first: falsify, then prove. Leave the easy nodes until the blocker survives.
-4. **Work in boxes.** A box is a fixed slice of time for one lens on one node and one method. At the end of the box the lens reports DEAD, ALIVE or SOLVED with an evidence file.
-5. **Halve.** At each halving point, rank the trees by blocker status and cut the lower half. Freed lenses move to the trees that are left.
-6. **Referee.** An independent referee grades every round: ON TRACK, DRIFTING or PIVOT. It keeps the YES and NO skeletons and the ranked trees.
-7. **Check.** No DEAD or SOLVED verdict counts until an independent checker re-derives it from the evidence alone.
-8. **Write the proof.** A checked solution becomes a dated, self-contained proof note. Then it becomes a formal proof and a submission to the problem's venue.
+A counterexample to a route obligation retires that angle. Return to the parent and try another angle. A counterexample to a necessary consequence refutes the parent when the checked implication has the parent's exact assumptions. Exhausted methods trigger a review. A stalled route leaves the opposite side open.
 
-[TREES.md](TREES.md) gives the numbers for steps 2 to 5.
+Check each proposed proof or refutation independently. Then record six decisions for the discovery: what to stop, the next blocker, the shortest path to closure, what to start, what to reuse and the changed risk. Update the affected chance estimate. Use the product of estimates on the chosen route as a working forecast, including parked obligations. Review the estimate against new evidence.
 
-## Fractal form
+## Allocate work
 
-Every node of a tree is itself a problem. When a node's expected cost passes 3 boxes, it becomes a sub-problem with its own target, portfolio, blocker, halving and referee pass. Its budget is a share of its parent's budget, set by the node's value.
+Give each node and method one owner. Start one lens on each new tree's blocker and spend spare capacity on the strongest unopened roots. Reallocate time from routes already closed by evidence. Reserve about 30% of the lenses for approaches outside the leading framing. After two rounds with no progress on the blocker, seek a different formulation. After three rounds with no closure, reassess the portfolio. Place heavy work where capacity is available and keep checkpoints that can move to another host.
 
-The same loop therefore runs at each scale. A medium problem uses it once or twice. A hard problem uses it at many levels, and the top levels run for weeks.
-
-## One process or two
-
-One process, with settings that change by scale. Hard problems add two things: a theory layer and longer boxes.
-
-| Setting | Medium (Erdős-type) | Hard (BSD-type) |
-|---|---|---|
-| Trees at start | 4 to 6 | 3 to 4 at the top; 4 to 6 at each sub-problem |
-| Box | 60 min | days at the top; 60 min at the leaves |
-| Halving point | every 2 boxes | every milestone at the top; every 2 boxes at the leaves |
-| Forced review | 3 boxes with no node closed | 3 milestones with no node closed |
-| Theory layer | borrow existing results | build a field layer: definitions, lemma library, formal blueprint |
-| Budget | tens of agent-hours | months; set per milestone |
-| Formal proof | the final proof | every layer, as it is built |
-
-The theory layer is a library of definitions, lemmas and barriers for one field. A barrier is a result that closes a route. Every tree reuses the layer. A formal blueprint links the top theorem to its node lemmas, so the dependency graph shows the blocker and the free work.
-
-## Roles
-
-| Role | Does | Never |
-|---|---|---|
-| Coordinator | owns the tree, the ledger (`TRIED.md`, `IDEAS.md`) and the run; applies the referee's verdict within one round | runs lenses |
-| Lens | attacks one node with one method in one box; reports a verdict with evidence | works a node another lens owns with the same method |
-| Referee | grades the round, keeps the YES and NO skeletons, ranks trees, clears impact passes | runs lenses or defends a branch |
-| Blind reframer | writes 6 to 8 framings before it sees the attack; lists the ones the attack lacks | reads the attack first |
-| Checker | re-derives every DEAD and SOLVED claim from its evidence alone | checks its own claim |
-
-Briefs for each role are in [templates/](templates/).
-
-## Rules as code
-
-Agents forget prose rules in long contexts. The queue ([tools/mathq](tools/mathq/)) turns each rule into a refusal or an automatic action.
-
-Refusals:
-- a second claim on the same node and method.
-- a proof claim on a node with no finished falsify pass.
-- a claim under a proved or refuted ancestor, or on a node marked as hard as the target.
-- a report with no evidence file.
-- a DEAD or SOLVED verdict counted before an independent check passes.
-
-Automatic actions:
-- a proved or refuted node cancels every claim in its subtree.
-- a proved outcome refutes its complement. A refuted assumption refutes every node that assumes it. A checked barrier closes the routes it names.
-- a claim with no heartbeat for 20 min is released.
-- a node with no advance in 2 rounds is marked SUSPECT. 3 rounds with no node closed raise PIVOT.
-- every proved, refuted or solved node opens an impact pass for the referee.
-- at each rung, the portfolio command refutes trees with a dead blocker, suspends the lower half of the rest and splits the lenses among the survivors.
-- a checked full solution writes the send checklist.
+The [local runner](tools/solve/) demonstrates claim, screen, check and portfolio mechanics. Apply the full procedure when directing a research run, including the logical scope of each edge and the delivery gates.
