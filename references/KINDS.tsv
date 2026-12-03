@@ -1,0 +1,20 @@
+kind	roots	what_it_is	fits_shape
+LIMITS-COMPACTNESS	FINITIZE,COMPACTNESS,ULTRAFILTER,NONSTANDARD,DST-BAIRE	Pass between finite and infinite: Konig, compactness, ultrafilters, Baire-generic objects	q:infinitary,ask:exist-infinite,ask:exist,obj:permutation,con:colouring
+PROBABILITY	PROB,LLL,NIBBLE,DRC,ENTROPY	Random object plus alterations, local lemma, nibble, entropy counting	ask:exist,ask:asymptotic,con:colouring,obj:graph,obj:set-system,obj:permutation
+DESCENT-EXTREMAL	MIN-CE,EXTREMAL,WORK-BACKWARDS	Minimal counterexample, infinite descent, extremal element, criticality	ask:exist,obj:integers,obj:graph,ask:exact
+POTENTIAL	POTENTIAL,DISCHARGING,INVARIANT	Weight or potential function, monovariant, invariant colouring as obstruction	con:colouring,obj:graph,ask:exist,q:forall
+GAMES	GAMES	Recast as a game: strategy stealing, Maker-Breaker, Banach-Mazur	con:colouring,q:forall,q:infinitary
+CONSTRUCTION	EXPLICIT-ALG,LIFT-ITERATE,COUNTEREX-FIRST	Explicit or algebraic construction, lift a small solution, counterexample first	ask:exist,ask:exist-infinite,con:ap-free,obj:points,obj:permutation
+SEARCH	SEARCH-SAT,DECIDE-AUTOMATIC	Computer search, SAT/ILP, decide inside automatic objects	ask:exist,ask:finite,ask:exact,obj:permutation,obj:graph
+FOURIER	FOURIER,ANALYTIC-NT,SPECTRAL	Fourier and circle method, exponential sums, eigenvalues	con:ap-free,con:sums,obj:primes,ask:density,ask:asymptotic
+ERGODIC	ERGODIC	Correspondence principle, recurrence, topological dynamics on a compact space of objects	con:ap-free,ask:density,q:infinitary,con:colouring
+ALGEBRAIC	POLY	Polynomial method, number fields, algebraic geometry, group actions	obj:points,con:distance,con:ap-free,obj:integers
+CHANGE-OBJECT	CHANGE-OBJECT,GENERALISE,SYMMETRISE	Reformulate in another object, generalise, normalise by symmetry	any
+INDUCTION-ON-SCALE	STRENGTHEN-IND,TENSOR-POWER,DENSITY-INC	Induct over scales or blocks, strengthen the hypothesis, amplify, density increment	ask:asymptotic,ask:density,con:ap-free,obj:permutation
+STRUCTURE-RANDOMNESS	REGULARITY,CONTAINERS,STABILITY,ABSORB	Regularity, containers, stability, absorption	obj:graph,obj:set-system,ask:asymptotic,ask:exact
+PARTITION-REGULARITY	RAMSEY,HINDMAN	Ramsey, van der Waerden, Hindman, IP sets, Rado	con:colouring,con:ap-free,q:forall,q:infinitary
+DUALITY	LP-SDP,FLAG	LP or SDP duality, flag algebras, weighted fractional relaxations	obj:graph,obj:set-system,ask:exact,ask:asymptotic
+COUNTING	PIGEONHOLE,DOUBLE-COUNT,ELEMENTARY	Pigeonhole, double counting, short elementary bound	ask:asymptotic,ask:exist,obj:integers
+LOCAL-ARITHMETIC	SIEVE,CRT-COVER	Sieve, CRT and covering congruences, valuations and primitive divisors	obj:integers,obj:primes,con:divisibility,con:covering,con:gaps
+LITERATURE	LIT-SWEEP,PROOF-MINING,AUX-PROBLEM,FUSE-RECENT	Find it in the literature, mine a neighbour's proof, fuse a recent theorem	any
+REDUCE	SPECIALISE,WEAKEN,HARD-CORE	Special cases, weaker version, locate the hard core	any

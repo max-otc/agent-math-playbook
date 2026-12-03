@@ -38,7 +38,7 @@ cd agent-math-playbook
 python3 tools/solve/solve.py examples/toy-problem.md --agent stub
 ```
 
-The stub agent plays every role through the queue and does no mathematics. It shows the whole loop in under 60 s and needs no account. It opens four demo trees: one is refuted after an independent check, one is suspended at the first halving rung, one advances, and one reaches a checked solution. The command prints the paths of `RUN.md` (trees, status, event log) and the dated proof note, both in a new folder under `runs/`. Both files say that the run is simulated.
+The stub agent plays every role through the queue and does no mathematics. It shows the whole loop in under 60 s and calls no model. It opens four demo trees: one is refuted after an independent check, one is suspended at the first halving rung, one advances, and one reaches a checked solution. The command prints the paths of `RUN.md` (trees, status, event log) and the dated proof note, both in a new folder under `runs/`. Both files say that the run is simulated.
 
 A real run uses any agent command line that takes a prompt:
 
@@ -59,8 +59,11 @@ The agent command must let the agent run shell commands and write files in the r
 | [TREES.md](TREES.md) | when to start a tree, rush its blocker, kill it, or switch, with numbers |
 | [STRATEGIES.md](STRATEGIES.md) | the strategy catalogue: when, how, cost, evidence |
 | [references/ROOTS.md](references/ROOTS.md) | the strategy library: 53 first moves for a problem, each with its first split, cheap test, blocker, cost and Lean template; priors from the first moves of 115 resolved Erdős problems ([roots.tsv](references/roots.tsv)) |
+| [references/ANGLES.tsv](references/ANGLES.tsv) | the angle library: 193 moves for one node of a tree, of 19 angle types, each with its triggers, steps, cheap test, failure signs and sourced examples |
+| [references/CORPUS.tsv](references/CORPUS.tsv) | 1,353 solved hard problems from many fields, 1901 to 2025, each with the move that cracked it |
+| [references/PATTERNS.md](references/PATTERNS.md) | how Erdős problems cracked from May to November 2026, and the 19 general kinds of root ([KINDS.tsv](references/KINDS.tsv)) |
 | [scripts/selector.py](scripts/selector.py) | ranks the library's first moves for a problem statement: `python3 scripts/selector.py select --file my-problem.md` |
-| [templates/](templates/) | role briefs: coordinator, lens, referee, blind reframer, checker |
+| [templates/](templates/) | role briefs: coordinator, lens, referee, blind reframer, checker; the status report |
 | [tools/mathq](tools/mathq/) | the proof queue: claims, verdicts, checks, cuts |
 | [tools/solve](tools/solve/) | the one-command local run |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | how to add a strategy, report a run or fix a tool |

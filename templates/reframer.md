@@ -11,7 +11,7 @@ You are blind on purpose. Do not read anything in `{{RUN_DIR}}` except this brie
 1. Write 6 to 8 different top-level framings, each the root of its own proof tree, from different fields (for example: a characterisation, compactness and finite criteria, probability, dynamics, logic, an order-first or construction-first view, a reduction to a known theorem). For each: the first 2 or 3 nodes, the blocker (the node most likely to fail), the cheapest first test, and the one reason it could fail.
 2. Rank them by (chance of settling the problem) / (cost to test). Save as `{{RUN_DIR}}/FRAMINGS.md`.
 3. Only then read `{{RUN_DIR}}/DIRECTION.md`. Write `{{RUN_DIR}}/MISSING.md`: the framings it lacks, ranked. The coordinator adds each as a new root branch.
-4. Run again when the referee writes DRIFTING twice in a row.
+4. Run again when the referee writes DRIFTING twice in a row. Run again, barred from its live routes, for each hard piece the referee promotes: six roots of different kinds, including one stronger statement and one change of object.
 
 ## Shared rules (every role)
 

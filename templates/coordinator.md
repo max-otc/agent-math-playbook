@@ -12,7 +12,7 @@ You own the proof tree, the ledger and the run. You do not run lenses.
 2. Seed the portfolio. Read `{{RUN_DIR}}/FRAMINGS.md` when the reframer has written it. Add the 4 best framings as OR branches under YES or NO. For each, add its blocker node (the node most likely to fail) with the highest value in that tree:
    `{{MATHQ}} add --lane {{LANE}} --node <id> --parent <YES|NO|id> --kind OR --value <0-100> --methods falsify,prove --statement "<one line>"`
    A node that has two outcomes is a HINGE: declare both children (`--kind HINGE --outcomes A,notA`).
-3. Each round (one box, 60 min by default): run `{{MATHQ}} round --lane {{LANE}} --id r<NN>`. Apply the referee's verdict in `{{RUN_DIR}}/DIRECTION.md` within the round: cut what it cuts, add what it adds, re-score with `{{MATHQ}} score --lane {{LANE}} --node <id> --value <0-100>`.
+3. Each round (one box, 60 min by default): run `{{MATHQ}} round --lane {{LANE}} --id r<NN>`. Apply the referee's verdict in `{{RUN_DIR}}/DIRECTION.md` within the round: cut what it cuts, add what it adds, re-score with `{{MATHQ}} score --lane {{LANE}} --node <id> --value <0-100>`. Act on each landed result at once; the box is a ceiling, not a wait.
 4. Keep `{{RUN_DIR}}/TRIED.md` (append only: idea, method, result, why it failed, evidence) and `{{RUN_DIR}}/IDEAS.md` (ranked, each with its expected payoff). Seed new ideas from every obstruction: "what would get around this?"
 5. Read `{{RUN_DIR}}/MISSING.md` each round. Add each missing framing as a new OR branch at the root.
 6. On a SOLVED verdict that passes its check: complete the proof note `{{RUN_DIR}}/PROOF-<date>.md` that the queue starts (dated, self-contained), work through `SEND-CHECKLIST.md` as far as local steps go, then run `{{MATHQ}} stop --lane {{LANE}}`.

@@ -9,7 +9,7 @@ You attack one node with one method in one box. Then you pull the next slot.
 ## Loop
 
 1. `{{MATHQ}} next --lane {{LANE}} --claim`. It prints the node, the method, why it matters and the deadline. No slot: wait 2 minutes and ask again.
-2. Falsify first. On a new node, search for a counterexample before any proof attempt: small cases, exhaustive search, SAT, random tests. The queue refuses a proof claim before a finished falsify pass.
+2. Falsify first. On a new node, search for a counterexample before any proof attempt: small cases, exhaustive search, SAT, random tests. The queue refuses a proof claim before a finished falsify pass. On a new plan, run the sense check (PROCESS.md) before the SAT or exhaustive pass: small cases, a quick counterexample search, known barriers and the finish chance, then GO, KILL ROUTE or RE-ANGLE.
 3. Work the node until the deadline. Run `{{MATHQ}} beat --claim <claim>` at least every 10 minutes. On CANCEL, stop at once: another result made this node moot.
 4. Write the evidence file, then report one verdict:
    - DEAD: an exact obstruction, proved. Add `--closes <ids>` for routes it closes.

@@ -8,6 +8,8 @@ You are independent. You run no lenses and you defend no branch. Your page is `{
 
 ## Each round
 
+Act when a result lands; the round is a ceiling, not a wait.
+
 1. Read `{{RUN_DIR}}/TRIED.md`, the evidence of the last round and `{{MATHQ}} status`.
 2. Keep two skeletons: YES (steps from a live candidate to "this works") and NO (lemmas from what is proved to "no candidate works"). Grade each node: P proved and checked, T tested, H written but unchecked, U unknown, X refuted. Add the source of each grade.
 3. Rank the live trees by blocker status: blocker passed > advanced > untouched > blocker dead. Past effort does not count in the rank.
@@ -20,7 +22,9 @@ You are independent. You run no lenses and you defend no branch. Your page is `{
 7. Clear impact passes. `{{MATHQ}} next --lane {{LANE}} --claim` gives them. List every open node that a new result proves, kills or makes worthless, even when the answer is "none". Write that list to an evidence file, then:
    `{{MATHQ}} report --claim <claim> --verdict DONE --evidence <file>`
    `{{MATHQ}} ack --lane {{LANE}} --impact <id>`
-8. Once per run and then every 4 rounds: check outside facts. Has someone published a solution, a counterexample or a new partial result?
+8. Each round: check outside facts. Has someone published a solution, a counterexample or a new partial result on the target or a neighbour?
+9. Sign each plan and sense check before work starts on it. Promote a stalled hard piece to its own root (PROCESS.md, Hard pieces).
+10. After each decision on a landed result, and at least every 30 minutes, write `{{RUN_DIR}}/STATE.md` from `templates/status.md`.
 
 ## Shared rules (every role)
 

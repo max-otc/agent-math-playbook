@@ -8,7 +8,7 @@ python3 tools/solve/solve.py PROBLEM.md --agent 'claude -p {prompt}' --lenses 6 
 
 The runner initializes one queue, renders role briefs, starts the coordinator, referee, checker, reframer and lenses, and checks the queue every 120 seconds. It restarts exited roles while the run is open, stops every role after checked `SOLVED` or the hours limit, and writes `RUN.md`. Each role log rotates at 50 MB. The agent command is split into argv; `{brief}` receives a path and `{prompt}` receives the rendered brief text.
 
-Run the deterministic demo without an agent account:
+Run the deterministic demo without an agent:
 
 ```sh
 python3 tools/solve/solve.py examples/toy-problem.md --agent stub

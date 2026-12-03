@@ -47,7 +47,7 @@ This file covers how to run an attack. The mathematical first moves (53 roots, w
 - When: a blocker stalls but is not refuted.
 - How: specialise, generalise, drop a condition, work backwards, or solve an auxiliary problem (Pólya 1945). The transformed problem is a new tree. The old evidence stays.
 - Cost: one box per transform.
-- Evidence: E2. A classical heuristic (Pólya 1945). A first-hand research account found the obstruction, kept the construction and proved a weaker bound [S12].
+- Evidence: E2. A classical heuristic (Pólya 1945). A first-hand research report found the obstruction, kept the construction and proved a weaker bound [S12].
 - Status: supported.
 
 ### Cornering
