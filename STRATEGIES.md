@@ -34,6 +34,13 @@ This file covers how to run an attack. The mathematical first moves (53 roots, w
 - Evidence: E2. A lab's proof agents cap each episode at 5 prover queries and 90 edits, and typically run 400 simulations per subgoal [S10].
 - Status: supported.
 
+### Leap routes keep their place
+- When: a route's answer must be a uniform statement that no case computation yields: a limit or compactness argument, a change of object, an extremal or minimal counterexample.
+- How: mark the route a leap. It keeps one lens through its first three rungs and one owner through its first 3 hours, whatever its score or rank. While the case computation moves no chance, it gets more rungs. After that it is ranked like the rest.
+- Cost: one lens per leap route for three rungs.
+- Evidence: E1. In one attack, a limit route sat at zero effort for 60 hours under a score bar while finite work ran, and an outside limit argument solved the problem. On a frozen replay of 21 decision points, the rule left ranking accuracy unchanged (0.67 before and after).
+- Status: proposed.
+
 ## Framing
 
 ### Blind reframing

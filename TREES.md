@@ -38,8 +38,9 @@ The theory gives the shape of each rule, not its constants. The constants are de
 1. **Blocker dead.** A checked DEAD verdict on the blocker refutes the tree and cancels every claim in it. A counterexample can suggest a repaired statement that is still strong enough. That repair is a new tree (Lakatos: incorporate the lemma, do not bar the monster).
 2. **Halving.** At each rung, rank the live trees: blocker passed, then advanced (a node closed or opened), then untouched, then blocker dead. Keep the upper half, at least 2 trees. Freed lenses move to the survivors.
 3. **Protect slow starters.** In its first rung, a tree is cut only for a dead blocker. Lack of progress is not enough (Hyperband keeps patient brackets for this reason).
-4. **Sunk cost does not count.** Boxes already spent never raise a tree's rank.
-5. **A timeout is not a refutation.** A box that ends with no verdict leaves the node open. Only a proved obstruction kills a node.
+4. **Leap routes.** A route is a leap when its answer must be a uniform statement that no case computation yields: a limit or compactness argument, a change of object, an extremal or minimal counterexample. It keeps one lens through its first three rungs, whatever its rank, and gets more rungs while the case computation moves no chance. After that it is ranked like the rest.
+5. **Sunk cost does not count.** Boxes already spent never raise a tree's rank.
+6. **A timeout is not a refutation.** A box that ends with no verdict leaves the node open. Only a proved obstruction kills a node.
 
 ## Maximum time in a tree
 
